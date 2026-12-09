@@ -2,22 +2,22 @@
   "org": "BuddhistAI",
   "people": [
     {
-      "login": "tenkus47",
-      "contributions": 255,
-      "sources": [
-        "arena_backend",
-        "arena_frontend"
-      ]
-    },
-    {
       "login": "kaldan007",
-      "contributions": 212,
+      "contributions": 328,
       "sources": [
         "arena_backend",
         "arena_frontend",
         "bo-quotation-detection",
         "buddhist-eval",
         "credited"
+      ]
+    },
+    {
+      "login": "tenkus47",
+      "contributions": 255,
+      "sources": [
+        "arena_backend",
+        "arena_frontend"
       ]
     },
     {
