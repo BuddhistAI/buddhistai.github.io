@@ -3,7 +3,7 @@
   "people": [
     {
       "login": "kaldan007",
-      "contributions": 340,
+      "contributions": 342,
       "sources": [
         "arena_backend",
         "arena_frontend",
@@ -49,6 +49,14 @@
     {
       "login": "Karma-Tsering",
       "contributions": 36,
+      "sources": [
+        "arena_backend",
+        "arena_frontend"
+      ]
+    },
+    {
+      "login": "lobsam",
+      "contributions": 22,
       "sources": [
         "arena_backend",
         "arena_frontend"
