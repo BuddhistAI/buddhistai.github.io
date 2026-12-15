@@ -21,16 +21,11 @@
       ]
     },
     {
-      "login": "tentse",
-      "contributions": 98,
-      "sources": [
-        "arena_backend"
-      ]
-    },
-    {
       "login": "ngawangtrinley",
-      "contributions": 77,
+      "contributions": 214,
       "sources": [
+        "arena_backend",
+        "arena_frontend",
         "buddhist-skills",
         "buddhist-benchmarks",
         ".github",
@@ -47,11 +42,19 @@
       ]
     },
     {
+      "login": "tentse",
+      "contributions": 98,
+      "sources": [
+        "arena_backend"
+      ]
+    },
+    {
       "login": "lobsam",
-      "contributions": 63,
+      "contributions": 93,
       "sources": [
         "arena_backend",
-        "arena_frontend"
+        "arena_frontend",
+        "arena-script-runner"
       ]
     },
     {
