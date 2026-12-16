@@ -22,7 +22,7 @@
     },
     {
       "login": "ngawangtrinley",
-      "contributions": 214,
+      "contributions": 220,
       "sources": [
         "arena_backend",
         "arena_frontend",
@@ -42,19 +42,19 @@
       ]
     },
     {
-      "login": "tentse",
-      "contributions": 98,
-      "sources": [
-        "arena_backend"
-      ]
-    },
-    {
       "login": "lobsam",
-      "contributions": 93,
+      "contributions": 98,
       "sources": [
         "arena_backend",
         "arena_frontend",
         "arena-script-runner"
+      ]
+    },
+    {
+      "login": "tentse",
+      "contributions": 98,
+      "sources": [
+        "arena_backend"
       ]
     },
     {
