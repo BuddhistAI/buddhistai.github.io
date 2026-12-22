@@ -403,7 +403,7 @@ footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
         <p>Finds the sa-bcad outline headings in a commentary, with their level and position.</p>
         <div class="picks">
           <div class="pick top"><span class="lab">Best performance</span><span class="score num">0.962</span><span class="meta">sa-bcad method · Sonnet 5.5 · ≈$1.20 / 100 pages</span></div>
-          <div class="pick val"><span class="lab">Most efficient</span><span class="score num">0.824</span><span class="meta">GEPA-optimized · Haiku 5.5 · ≈$0.05 / 100 pages</span></div>
+          <div class="pick val"><span class="lab">Most efficient</span><span class="score" style="font-size:16px">To be decided</span><span class="meta">Costs are only estimated so far</span></div>
         </div>
         <div class="foot"><span class="tag">toc-extraction-tibetan</span><a href="#leaderboard">Leaderboard</a><a href="https://github.com/BuddhistAI/toc-extraction-tibetan">Task repo</a></div>
       </article>
@@ -457,7 +457,7 @@ footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
   </div></div>
   <div class="leaders" aria-label="Recent new leaders">
     <div class="leader"><span class="lab">New leader · 2026-11-13</span><b>TOC extraction (sa-bcad method)</b><span>Table of contents, Tibetan · 0.962 on Sonnet 5.5</span></div>
-    <div class="leader"><span class="lab">New most efficient pick · 2026-11-13</span><b>TOC extraction (GEPA-optimized)</b><span>Table of contents, Tibetan · 0.824 for $0.05 / 100 pages</span></div>
+    <div class="leader"><span class="lab">New number 1 on Haiku 5.5 · 2026-11-13</span><b>TOC extraction (GEPA-optimized)</b><span>Table of contents, Tibetan · 0.824 for ≈$0.05 / 100 pages</span></div>
     <div class="leader open"><span class="lab">Next leader</span><b>Your model or skill here</b><span><a href="#submit">Paste your repo</a> and we announce the winner on LinkedIn and X.</span></div>
   </div>
   <div class="lb" id="lb-skills">
@@ -466,7 +466,7 @@ footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
       <ol>
         <li><b>Score</b> is the task's headline metric, 0 to 1. Here: how well the outline matches the reference.</li>
         <li><b>Gain</b> is what the skill adds over the same model with a plain prompt.</li>
-        <li><b>Cost</b> is the API bill for 100 pages. Most efficient is the top score at 20% of the top cost or less.</li>
+        <li><b>Cost</b> is the API bill for 100 pages. Most efficient is the top score at 20% of the top cost or less, once costs are measured (≈ is an estimate).</li>
         <li>Only compare rows on the same <b>benchmark version</b>.</li>
       </ol>
     </aside>
@@ -512,7 +512,7 @@ footer .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
           <thead><tr><th>#</th><th>Model</th><th class="r">TOC, Tibetan<br>no skill</th><th class="r">With best skill</th><th class="r">Q&amp;A, Thai Dhamma exams</th><th class="r">Cost / 100 pages</th></tr></thead>
           <tbody>
             <tr><td class="num">1</td><td>Claude Sonnet 5.5<span class="badge top">Best performance</span></td><td class="r num">0.951</td><td class="r num">0.962</td><td class="r num">–</td><td class="r num">≈$0.76</td></tr>
-            <tr><td class="num">2</td><td>Claude Haiku 5.5<span class="badge val">Most efficient</span></td><td class="r num">0.741</td><td class="r num">0.824</td><td class="r num">–</td><td class="r num">≈$0.034</td></tr>
+            <tr><td class="num">2</td><td>Claude Haiku 5.5</td><td class="r num">0.741</td><td class="r num">0.824</td><td class="r num">–</td><td class="r num">≈$0.034</td></tr>
             <tr class="base"><td>–</td><td>GPT, Gemini, Qwen, DeepSeek, Llama…</td><td class="r">not run yet</td><td class="r">–</td><td class="r">–</td><td class="r">–</td></tr>
           </tbody>
         </table></div>
@@ -834,7 +834,7 @@ setKind("skill");
 
 const answers={
  ocr:{html:`<div class="answer"><div class="pick top"><span class="lab">Best performance</span><span class="score num">3.2%</span><span class="meta">character errors (lower is better) · BDRC OCR Yigdzin-v1</span></div><div class="pick val"><span class="lab">Most efficient</span><span class="score" style="font-size:16px">Not measured yet</span><span class="meta">This board has no cost data. Runner-up: MITRA-BDRC (Qwen 0.8B), 7.3%</span></div><div class="note">From BDRC's open <a href="https://huggingface.co/spaces/BDRC/tibetan-ocr-leaderboard">Tibetan OCR leaderboard</a>: 472 pages of woodblock prints and manuscripts, updated 2026-11-07.</div></div>`},
- toc:{top:["0.962","sa-bcad method skill · Sonnet 5.5","≈$1.20 / 100 pages"],val:["0.824","GEPA-optimized skill · Haiku 5.5","≈$0.05 / 100 pages"]},
+ toc:{top:["0.962","sa-bcad method skill · Sonnet 5.5","≈$1.20 / 100 pages"],val:null},
  qa:{none:"Benchmark ready (4,075 Thai exam questions). Model results come with the first runs."},
  tr:{none:"No benchmark yet. Translation will be judged in the arena. Tell us you need it."},
  clean:{none:"No benchmark yet. Share your test data and we will rank solutions for it."},
@@ -842,7 +842,7 @@ const answers={
  other:{none:'Not on the list? <a href="#request">Tell us what you need</a> and we will look for the best AI for it.'}
 };
 function showAnswer(){const a=answers[document.getElementById("pick-task").value];
- document.getElementById("pick-out").innerHTML=a.html?a.html:a.top?`<div class="answer"><div class="pick top"><span class="lab">Best performance</span><span class="score num">${a.top[0]}</span><span class="meta">${a.top[1]} · ${a.top[2]}</span></div><div class="pick val"><span class="lab">Most efficient</span><span class="score num">${a.val[0]}</span><span class="meta">${a.val[1]} · ${a.val[2]}</span></div></div>`:`<div class="answer"><div class="none">${a.none}</div></div>`;}
+ document.getElementById("pick-out").innerHTML=a.html?a.html:a.top?`<div class="answer"><div class="pick top"><span class="lab">Best performance</span><span class="score num">${a.top[0]}</span><span class="meta">${a.top[1]} · ${a.top[2]}</span></div><div class="pick val"><span class="lab">Most efficient</span>${a.val?`<span class="score num">${a.val[0]}</span><span class="meta">${a.val[1]} · ${a.val[2]}</span>`:`<span class="score" style="font-size:16px">To be decided</span><span class="meta">Costs are only estimated so far</span>`}</div></div>`:`<div class="answer"><div class="none">${a.none}</div></div>`;}
 // request form
 
 function rqLink(){const v=id=>document.getElementById(id).value.trim();
