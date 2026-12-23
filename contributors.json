@@ -14,7 +14,7 @@
     },
     {
       "login": "ngawangtrinley",
-      "contributions": 257,
+      "contributions": 321,
       "sources": [
         "arena_backend",
         "arena_frontend",
@@ -34,20 +34,20 @@
       ]
     },
     {
+      "login": "lobsam",
+      "contributions": 290,
+      "sources": [
+        "arena_backend",
+        "arena_frontend",
+        "arena-script-runner"
+      ]
+    },
+    {
       "login": "tenkus47",
       "contributions": 255,
       "sources": [
         "arena_backend",
         "arena_frontend"
-      ]
-    },
-    {
-      "login": "lobsam",
-      "contributions": 246,
-      "sources": [
-        "arena_backend",
-        "arena_frontend",
-        "arena-script-runner"
       ]
     },
     {
