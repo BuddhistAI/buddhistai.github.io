@@ -14,7 +14,7 @@
     },
     {
       "login": "ngawangtrinley",
-      "contributions": 321,
+      "contributions": 330,
       "sources": [
         "arena_backend",
         "arena_frontend",
@@ -29,13 +29,15 @@
         "template-skill-repo",
         "template-benchmark",
         "translation-tibetan-to-french",
+        "speech-to-text-tai-situ-tibetan-benchmark",
+        "speech-to-text-karmapa-ogyen-trinley-tibetan-benchmark",
         "member",
         "credited"
       ]
     },
     {
       "login": "lobsam",
-      "contributions": 290,
+      "contributions": 312,
       "sources": [
         "arena_backend",
         "arena_frontend",
