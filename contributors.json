@@ -2,6 +2,15 @@
   "org": "BuddhistAI",
   "people": [
     {
+      "login": "lobsam",
+      "contributions": 423,
+      "sources": [
+        "arena_backend",
+        "arena_frontend",
+        "arena-script-runner"
+      ]
+    },
+    {
       "login": "kaldan007",
       "contributions": 342,
       "sources": [
@@ -33,15 +42,6 @@
         "speech-to-text-karmapa-ogyen-trinley-tibetan-benchmark",
         "member",
         "credited"
-      ]
-    },
-    {
-      "login": "lobsam",
-      "contributions": 312,
-      "sources": [
-        "arena_backend",
-        "arena_frontend",
-        "arena-script-runner"
       ]
     },
     {
