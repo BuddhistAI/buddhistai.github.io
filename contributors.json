@@ -11,19 +11,8 @@
       ]
     },
     {
-      "login": "kaldan007",
-      "contributions": 342,
-      "sources": [
-        "arena_backend",
-        "arena_frontend",
-        "bo-quotation-detection",
-        "buddhist-eval",
-        "credited"
-      ]
-    },
-    {
       "login": "ngawangtrinley",
-      "contributions": 330,
+      "contributions": 347,
       "sources": [
         "arena_backend",
         "arena_frontend",
@@ -40,7 +29,34 @@
         "translation-tibetan-to-french",
         "speech-to-text-tai-situ-tibetan-benchmark",
         "speech-to-text-karmapa-ogyen-trinley-tibetan-benchmark",
+        "speech-to-text-sakya-trichen-tibetan-benchmark",
+        "speech-to-text-cheng-yen-mandarin-benchmark",
+        "speech-to-text-daigu-gensho-japanese-benchmark",
+        "speech-to-text-dalai-lama-tibetan-benchmark",
+        "speech-to-text-gnanananda-thero-sinhala-benchmark",
+        "speech-to-text-khenpo-sodargye-tibetan-benchmark",
+        "speech-to-text-khenpo-tsultrim-lodro-tibetan-benchmark",
+        "speech-to-text-luangpor-pramote-thai-benchmark",
+        "speech-to-text-pa-auk-sayadaw-burmese-benchmark",
+        "speech-to-text-paisal-visalo-thai-benchmark",
+        "speech-to-text-pomnyun-sunim-korean-benchmark",
+        "speech-to-text-san-sochea-khmer-benchmark",
+        "speech-to-text-sitagu-sayadaw-burmese-benchmark",
+        "speech-to-text-thich-nhat-tu-vietnamese-benchmark",
+        "speech-to-text-thich-phap-hoa-vietnamese-benchmark",
+        "speech-to-text-vajiramedhi-thai-benchmark",
         "member",
+        "credited"
+      ]
+    },
+    {
+      "login": "kaldan007",
+      "contributions": 342,
+      "sources": [
+        "arena_backend",
+        "arena_frontend",
+        "bo-quotation-detection",
+        "buddhist-eval",
         "credited"
       ]
     },
